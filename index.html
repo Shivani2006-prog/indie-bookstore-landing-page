@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ink & Pages Bookstore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Ink & Pages</h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#books">Collection</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Discover Stories That Stay With You</h1>
+
+            <p>
+                Explore carefully selected books from independent
+                authors and publishers. Find your next favorite read.
+            </p>
+
+            <a href="#books" class="btn">
+                Browse Collection
+            </a>
+        </div>
+    </section>
+
+   
+    <section class="featured-books" id="books">
+
+        <h2>Featured Books</h2>
+
+        <div class="book-container">
+
+            <article class="book-card">
+
+            
+               <img src="images/book1.jpg" alt="Featured Book" class="book-image">
+                <h3>The Silent Forest</h3>
+
+                <p>
+                    A mystery novel filled with suspense,
+                    secrets, and unexpected twists.
+                </p>
+
+            </article>
+
+            <article class="book-card">
+
+                <img src="images/book2.jpg" alt="Featured Book" class="book-image">
+                <h3>Beyond The Horizon</h3>
+
+                <p>
+                    A journey of adventure, courage,
+                    and self-discovery.
+                </p>
+
+            </article>
+
+            <article class="book-card">
+
+               <img src="images/book3.jpg" alt="Featured Book" class="book-image">
+                <h3>Echoes of Time</h3>
+
+                <p>
+                    A historical fiction story connecting
+                    past and present through powerful memories.
+                </p>
+
+            </article>
+
+        </div>
+
+       
+        <p id="empty-state">
+            No books found.
+        </p>
+
+    </section>
+
+    
+    <section class="about" id="about">
+
+        <h2>Why Choose Us?</h2>
+
+        <div class="features">
+
+            <div class="feature-box">
+                <h3>📚 Curated Collection</h3>
+
+                <p>
+                    Every title is carefully selected to
+                    provide quality reading experiences.
+                </p>
+            </div>
+
+            <div class="feature-box">
+                <h3>✍️ Independent Authors</h3>
+
+                <p>
+                    We support talented independent writers
+                    and small publishers.
+                </p>
+            </div>
+
+            <div class="feature-box">
+                <h3>🎉 Community Events</h3>
+
+                <p>
+                    Participate in book discussions,
+                    reading clubs, and literary events.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    
+    <section class="newsletter" id="contact">
+
+        <h2>Join Our Newsletter</h2>
+
+        <form id="newsletter-form">
+
+            <label for="name">Name</label>
+
+            <input
+                type="text"
+                id="name"
+                name="name"
+                aria-label="Name"
+                placeholder="Enter your name"
+                required
+            >
+
+            <label for="email">Email</label>
+
+            <input
+                type="email"
+                id="email"
+                name="email"
+                aria-label="Email Address"
+                placeholder="Enter your email"
+                required
+            >
+
+            <button
+                type="submit"
+                aria-label="Subscribe to Newsletter">
+                Subscribe
+            </button>
+
+            <p id="loading">
+                Loading...
+            </p>
+
+        </form>
+
+    </section>
+    <footer>
+        <p>
+            © 2026 Ink & Pages Bookstore. All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
